@@ -9,3 +9,6 @@ https://www.dropbox.com/scl/fo/wp5wqepx19j4e8lttehxp/AKBcDgAtzdOA8pgdQykTFXA?rlk
 
 Collaboard:
 https://web.collaboard.app/share/UhmeVCEwnn6n92V4lN7REg
+
+Evaluation:
+https://evaluation.qa.com/Login.aspx?course=AEDXD3DA4M2&pin=4922830-17
