@@ -12,3 +12,8 @@ https://web.collaboard.app/share/UhmeVCEwnn6n92V4lN7REg
 
 Evaluation:
 https://evaluation.qa.com/Login.aspx?course=AEDXD3DA4M2&pin=4922830-17
+
+Contact me @: 
+Davide.alfano@qa.com
+https://www.linkedin.com/in/davide-Alfano-1041b232/
+
